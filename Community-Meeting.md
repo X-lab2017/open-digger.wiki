@@ -44,107 +44,70 @@ agenda:
 ## 2021.6.24
 host: sunshinemingo
 
-attendee: [sunshinemingo, wengzhenjie, frank-zsy, leofang327, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, bifenglin,zhuxiangning
+attendee: sunshinemingo, wengzhenjie, frank-zsy, leofang327, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, bifenglin,zhuxiangning
 
 agenda:
-    - content: Feature:add sofastack weekly report
-      proposer: sunshinemingo
-      participants: [wengzhenjie,frank-zsy]
-    - content: Discussion-We need to label issues and prs
-      proposer: sunshinemingo
-      participants: [frank-zsy]
-    - content: Discussion-How to organization our meeting content using GitHub
-      proposer: sunshinemingo
-      participants: []
-    - content: Summer2021
-      proposer: sunshinemingo
-      participants: [leofang327,kongzhongsanbu]
-    - content: New arch with Next.js + React SSG
-      proposer: frank-zsy
-      participants: []
-    - content: Document-Metric documentation on web site
-      proposer: frank-zsy
-      participants: []
-    - content: Dashboard-Visualization dashboard for data service status
-      proposer: frank-zsy
-      participants: [sunshinemingo]
+1. Feature:add sofastack weekly report
+2. Discussion-We need to label issues and prs
+3. Discussion-How to organization our meeting content using GitHub
+4. Summer2021
+5. New arch with Next.js + React SSG
+6. Document-Metric documentation on website
+7. Dashboard-Visualization dashboard for data service status
+
 ## 2021.6.17
-  host: sunshinemingo
-  attendee: [sunshinemingo, gymgym1212, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, tedliu1, bifenglin,zhuxiangning]
-  agenda:
-    - content: Feature Request-add a weekly case study for SOFAStack&MOSN community
-      proposer: sunshinemingo
-      participants: [zhuxiangning]
-    - content: Metrics
-      proposer: sunshinemingo
-      participants: [xiaoya-Esther,will-ww,tedliu1]
+host: sunshinemingo
+
+attendee: sunshinemingo, gymgym1212, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, tedliu1, bifenglin,zhuxiangning
+
+agenda:
+1. Feature Request-add a weekly case study for SOFAStack&MOSN community
+2. Metrics
+
 ## 2021.6.10
-  host: sunshinemingo
-  attendee: [sunshinemingo, wengzhenjie, gymgym1212, will-ww, birdflyi, tedliu1, bifenglin, zhuxiangning,mb0ma]
-  agenda:
-    - content: Add select data sql function
-      proposer: sunshinemingo
-      participants: []
-    - content: OSSChat
-      proposer: sunshinemingo
-      participants: [gymgym1212]
-    - content: Summer2021
-      proposer: sunshinemingo
-      participants: [will-ww]
-    - content: China Community Map
-      proposer: sunshinemingo
-      participants: [tedliu1, will-ww]
+host: sunshinemingo
+
+attendee: sunshinemingo, wengzhenjie, gymgym1212, will-ww, birdflyi, tedliu1, bifenglin, zhuxiangning,mb0ma
+
+agenda:
+1. Add select data sql function
+2. OSSChat
+3. Summer2021
+4. China Community Map
 
 ## 2021.6.03
-  host: sunshinemingo
-  attendee: [sunshinemingo, wengzhenjie, frank-zsy, gymgym1212, JingbenShi668, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, tedliu1, bifenglin]
-  agenda:
-    - content: Progress
-      proposer: frank-zsy
-      participants: []
-    - content: Time period selector
-      proposer: frank-zsy
-      participants: []
-    - content: Meeting records
-      proposer: frank-zsy
-      participants: [sunshinemingo]
-    - content: Metrics
-      proposer: frank-zsy
-      participants: [tedliu1, frank-zsy, will-ww, xiaoya-Esther]
-    - content: China Community Map
-      proposer: tedliu1
-      participants: [frank-zsy, will-ww]
+host: sunshinemingo
+
+attendee: sunshinemingo, wengzhenjie, frank-zsy, gymgym1212, JingbenShi668, kongzhongsanbu, will-ww, xiaoya-Esther, birdflyi, tedliu1, bifenglin
+
+agenda:
+1. Progress
+2. Time period selector
+3. Meeting records
+4. Metrics
+5. China Community Map
 
 ## 2021.5.27
-  host: sunshinemingo
-  attendee: [sunshinemingo, tedliu1, frank-zsy, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, gymgym1212, mb0ma]
-  agenda:
-    - content: Merit system
-      proposer: sunshinemingo
-      participants: [tedliu1, frank-zsy, gymgym1212, will-ww]
-    - content: Case study requirements
-      proposer: frank-zsy
-      participants: [tedliu1, frank-zsy, xiaoya-Esther, will-ww]
+host: sunshinemingo
+
+attendee: sunshinemingo, tedliu1, frank-zsy, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, gymgym1212, mb0ma
+
+agenda:
+1. Merit system
+2. Case study requirements
 
 ## 2021.5.20
-  host: sunshinemingo
-  attendee: [sunshinemingo, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming, dongshu2013, JingbenShi668, leofang327, gymgym1212]
-  agenda:
-    - content: save as pdf function
-      proposer: frank-zsy
-      participants: [sunshinemingo]
-    - content: Chinese open source projects report
-      proposer: frank-zsy
-      participants: [sunshinemingo]
-    - content: case study issue response & resolve period
-      proposer: frank-zsy
-      participants: [sunshinemingo]
-    - content: OssChat
-      proposer: sunshinemingo
-      participants: [gymgym1212]
-    - content: Summer 2021
-      proposer: sunshinemingo
-      participants: [yangming, leofang327, bifenglin, will-ww]
+host: sunshinemingo
+
+attendee: sunshinemingo, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming, dongshu2013, JingbenShi668, leofang327, gymgym1212
+
+agenda:
+1. save as pdf function
+2. Chinese open source projects report
+3. case study issue response & resolve period
+4. OssChat
+5. Summer 2021
+
 
 ## 2021.5.13
   host: sunshinemingo
