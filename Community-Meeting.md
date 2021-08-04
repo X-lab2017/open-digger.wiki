@@ -17,7 +17,7 @@ agenda:
 2. Offline report generation with React
 3. issue disscussion
 
-2021.7.15
+## 2021.7.15
 host: sunshinemingo
 
 attendee: sunshinemingo, wengzhenjie, frank-zsy, will-ww, leofang327, bifenglin, kongzhongsanbu, gymgym1212
@@ -110,72 +110,46 @@ agenda:
 
 
 ## 2021.5.13
-  host: sunshinemingo
-  attendee: [sunshinemingo, tedliu1, frank-zsy, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming, dongshu2013, mb0ma, JingbenShi668]
-  agenda:
-    - content: Document project name change
-      proposer: frank-zsy
-      participants: []
-    - content: Report visual style
-      proposer: frank-zsy
-      participants: []
-    - content: Logo files added into assets
-      proposer: frank-zsy
-      participants: []
-    - content: Case study of VSCode
-      proposer: frank-zsy
-      participants: [will-ww]
-    - content: Merit system
-      proposer: frank-zsy
-      participants: [will-ww, tedliu1]
-    - content: Summer 2021
-      proposer: sunshinemingo
-      participants: [will-ww, tedliu1]
-    - content: Contributors
-      proposer: tedliu1
-      participants: [will-ww, tedliu1, frank-zsy]
+host: sunshinemingo
+
+attendee: sunshinemingo, tedliu1, frank-zsy, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming, dongshu2013, mb0ma, JingbenShi668
+
+agenda:
+1. Document project name change
+2. Report visual style
+3. Logo files added into assets
+4. Case study of VSCode
+5. Merit system
+6. Summer 2021
+7. Contributors
 
 ## 2021.4.29
-  host: sunshinemingo
-  attendee: [sunshinemingo, tedliu1, frank-zsy, JingbenShi668, gymgym1212, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming]
-  agenda:
-    - content: Logo discussion
-      proposer: frank-zsy
-      participants: [tedliu1, will-ww, sunshinemingo, xiaoya-Esther]
-    - content: Pull request collaboration procedure
-      proposer: frank-zsy
-      participants: [hi-rustin]
-    - content: Online global report
-      proposer: frank-zsy
-      participants: [hi-rustin]
-    - content: Credit system details
-      proposer: frank-zsy
-      participants: [gymgym1212]
-    - content: Meeting time
-      proposer: frank-zsy
-      participants: [xiaoya-Esther]
+host: sunshinemingo
+
+attendee: sunshinemingo, tedliu1, frank-zsy, JingbenShi668, gymgym1212, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming
+
+agenda:
+1. Logo discussion
+2. Pull request collaboration procedure
+3. Online global report
+4. Credit system details
+5. Meeting time
 
 ## 2021.4.22
-  host: sunshinemingo
-  attendee: [sunshinemingo, tedliu1, frank-zsy, JingbenShi668, gymgym1212, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming]
-  agenda:
-    - content: Logo discussion
-      proposer: frank-zsy
-      participants: [tedliu1, will-ww]
-    - content: Docker image for sample data
-      proposer: frank-zsy
-      participants: [bifenglin, will-ww]
-    - content: Contribution procedure
-      proposer: frank-zsy
-      participants: []
+host: sunshinemingo
+
+attendee: sunshinemingo, tedliu1, frank-zsy, JingbenShi668, gymgym1212, xiaoya-Esther, wengzhenjie, will-ww, bifenglin, zhuxiangning, birdflyi, yangming
+
+agenda:
+1. Logo discussion
+2. Docker image for sample data
+3. Contribution procedure
 
 ## 2021.4.15
-  host: sunshinemingo
-  attendee: [sunshinemingo, wengzhenjie, gymgym1212, zhuxiangning, AnAsteria, will-ww, xiaoya-Esther, yangming, birdflyi, JingbenShi668, tedliu1]
-  agenda:
-    - content: New data description
-      proposer: frank-zsy
-      participants: [sunshinemingo]
-    - content: Design of credit system
-      proposer: gymgym1212
-      participants: [wengzhenjie, sunshinemingo, gymgym1212, xiaoya-Esther, tedliu1]
+host: sunshinemingo
+
+attendee: sunshinemingo, wengzhenjie, gymgym1212, zhuxiangning, AnAsteria, will-ww, xiaoya-Esther, yangming, birdflyi, JingbenShi668, tedliu1
+
+agenda:
+1. New data description
+2. Design of credit system
